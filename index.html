@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>💕 Nuestro Álbum Hello Kitty 💕</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="album-header">
+    <div class="hello-kitty-icon">🎀</div>
+    <h1>Para mi princesa 💖</h1>
+    <p>Cada foto es un recuerdo especial de nosotros ✨</p>
+    <div class="floating-hearts">
+      <span>💕</span><span>🌸</span><span>🎀</span><span>💫</span><span>🌷</span>
+    </div>
+  </header>
+
+  <!-- Galería -->
+  <main class="gallery-container">
+    <div class="gallery-grid" id="gallery"></div>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <img class="lightbox-img" id="lightbox-image" src="" alt="Foto" />
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+    <button class="lightbox-nav prev">&#10094;</button>
+    <button class="lightbox-nav next">&#10095;</button>
+  </div>
+
+  <!-- Onboarding -->
+  <div class="onboarding-overlay" id="onboardingOverlay">
+    <div class="onboarding-container">
+      <button class="onboarding-skip" id="skipOnboarding">Saltar 💨</button>
+      
+      <div class="onboarding-slides">
+        <div class="onboarding-slide active" data-slide="0">
+          <div class="slide-icon">🎀</div>
+          <h2>¡Hola, mi amor! 💖</h2>
+          <p>Te he preparado un álbum muy especial. Déjame mostrarte cómo funciona...</p>
+        </div>
+
+        <div class="onboarding-slide" data-slide="1">
+          <div class="slide-icon">📸</div>
+          <h2>Explora nuestras fotos</h2>
+          <p>Haz <strong>clic en cualquier foto</strong> para verla en grande.</p>
+        </div>
+
+        <div class="onboarding-slide" data-slide="2">
+          <div class="slide-icon">⬅️ ️</div>
+          <h2>Navega fácilmente</h2>
+          <p>Usa las <strong>flechas</strong> o <strong>teclas de dirección</strong>.</p>
+        </div>
+
+        <div class="onboarding-slide" data-slide="3">
+          <div class="slide-icon">❌</div>
+          <h2>Para cerrar</h2>
+          <p>Haz clic en la <strong>X</strong> o presiona <strong>ESC</strong>.</p>
+        </div>
+
+        <div class="onboarding-slide" data-slide="4">
+          <div class="slide-icon">💕</div>
+          <h2>¡Disfruta!</h2>
+          <p>Te amo más que a Hello Kitty. 🎀</p>
+        </div>
+      </div>
+
+      <div class="onboarding-controls">
+        <div class="onboarding-dots">
+          <span class="dot active" data-dot="0"></span>
+          <span class="dot" data-dot="1"></span>
+          <span class="dot" data-dot="2"></span>
+          <span class="dot" data-dot="3"></span>
+          <span class="dot" data-dot="4"></span>
+        </div>
+        <div class="onboarding-buttons">
+          <button class="btn-prev" id="prevSlide">Atrás</button>
+          <button class="btn-next" id="nextSlide">Siguiente ✨</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Help Button -->
+  <button class="help-button" id="helpButton" title="Ver tutorial">❓</button>
+
+  <!-- Footer -->
+  <footer class="album-footer">
+    <p>Hecho con 💖 para ti, mi amor</p>
+    <div class="signature">🎀 Tu Gordito - Billy 🎀</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
